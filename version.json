@@ -1,15 +1,15 @@
 {
   "configVersion": 1,
-  "minRequiredVersion": "1.0.14",
+  "minRequiredVersion": "1.1.8",
   "title": "🎉 New Update Available!",
-  "message": "New levels, New game, and logic challenges are waiting for you. Update now to continue your journey.",
+  "message": "New levels, New game - block blast, and logic challenges are waiting for you. Update now to continue your journey.",
   "adsEnabled": {
     "banner": true,
     "interstitial": true,
     "rewarded": true
   },
   "interstitial": {
-    "levelsBetweenAds": 5,
+    "levelsBetweenAds": 4,
     "minimumCooldownSeconds": 120
   },
   "rewarded": {
